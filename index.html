@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d17">
+
+    <title>هم‌صدا | تماس صوتی خصوصی</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="header">
+
+            <div class="logo">
+                <span class="logo-icon">◖</span>
+                هم‌صدا
+            </div>
+
+            <div class="secure">
+                <span class="secure-dot"></span>
+                ارتباط خصوصی
+            </div>
+
+        </header>
+
+
+        <section class="hero">
+
+            <div class="eyebrow">
+                PRIVATE VOICE ROOM
+            </div>
+
+            <h1>
+                فاصله، فقط یک لینک است.
+            </h1>
+
+            <p class="description">
+                یک اتاق اختصاصی بساز و دوستت را به مکالمه دعوت کن.
+            </p>
+
+
+            <div class="call-card">
+
+                <div class="status">
+
+                    <span id="statusDot"></span>
+
+                    <span id="statusText">
+                        آماده شروع تماس
+                    </span>
+
+                </div>
+
+
+                <div class="voice-stage" id="voiceStage">
+
+                    <div class="ring ring-one"></div>
+
+                    <div class="ring ring-two"></div>
+
+                    <div class="ring ring-three"></div>
+
+                    <div class="avatar">
+                        <span>🎙️</span>
+                    </div>
+
+                    <div class="sound-bars">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+
+                <h2 id="callTitle">
+                    هنوز به تماسی متصل نیستی
+                </h2>
+
+                <p id="callCaption">
+                    برای شروع یک اتاق بساز.
+                </p>
+
+
+                <div id="roomLinkBox" hidden>
+
+                    <div class="link-label">
+                        لینک اختصاصی دعوت
+                    </div>
+
+                    <div class="link-wrapper">
+
+                        <input
+                            id="roomLink"
+                            readonly
+                        >
+
+                        <button id="copyBtn">
+                            کپی
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div id="startActions">
+
+                    <button id="createBtn" class="primary">
+
+                        <span>ساخت اتاق و شروع تماس</span>
+
+                    </button>
+
+                    <button id="joinBtn" class="secondary">
+
+                        ورود با لینک دعوت
+
+                    </button>
+
+                </div>
+
+
+                <div id="callActions" hidden>
+
+                    <button id="micBtn" class="control-button">
+
+                        قطع میکروفون
+
+                    </button>
+
+                    <button id="endBtn" class="danger">
+
+                        پایان تماس
+
+                    </button>
+
+                </div>
+
+
+                <div id="errorText"></div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            <span>HAM SEDA</span>
+
+            <span>PRIVATE VOICE COMMUNICATION</span>
+
+        </footer>
+
+    </main>
+
+
+    <audio
+        id="remoteAudio"
+        autoplay
+        playsinline>
+    </audio>
+
+
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
